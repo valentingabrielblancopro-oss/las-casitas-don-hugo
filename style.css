@@ -1,0 +1,452 @@
+body{
+
+background-color: #ffffff;
+
+margin: 40px;
+
+
+
+
+
+}
+
+
+
+h1{
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+font-size : 70px;
+
+margin: 40px;
+
+left: 300px;
+
+}
+
+
+
+#descripcion{
+
+
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+font-size : 25px;
+
+margin: 40px;
+
+top: 40px ;
+
+
+
+left: 350px;
+
+}
+
+
+
+
+
+
+img{
+
+position: relative;
+
+left: 260px;
+
+border-radius: 20px ;
+
+margin: 40px;
+
+top: 50px;
+
+object-fit: cover;
+
+
+}
+
+#servicios {
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+left: -60px;
+
+top: 330px ;
+
+background-color: rgb(247, 228, 165);
+
+border-radius: 20px;
+
+max-width: 400px;
+
+padding: 10px 35px ;
+
+text-align: center;
+
+margin: 40px;
+
+
+}
+
+
+
+
+
+
+
+p{
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+left: 550px;
+
+margin: 40px;
+
+top: 600px;
+
+
+}
+
+h3{
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+left: 550px;
+
+top: 400px;
+
+margin: 40px;
+
+}
+
+#servicio{
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+left: -60px;
+
+top: 345px ;
+
+background-color: rgb(247, 228, 165);
+
+border-radius: 20px;
+
+max-width: 400px;
+
+padding: 50px 35px ;
+
+
+margin: 40px;
+
+
+
+
+}
+
+
+
+
+
+
+#reserva { color: rgb(131, 190, 124);
+
+position: relative;
+
+left: 520px;
+
+top: -500px;
+
+margin: 40px;
+
+
+font-size : 20px ;
+
+}
+
+
+
+
+
+
+
+
+
+
+#mapas{
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+left: 30px;
+
+top: 200px;
+
+
+text-align: center;
+
+background-color: rgb(247, 228, 165);
+
+border-radius: 20px;
+
+max-width: 400px;
+
+padding: 25px 25px ;
+
+margin: 40px;
+
+
+}
+.slider{
+    aspect-ratio: 10/16 ;
+    width: 900px;
+
+    position: relative;
+    display: flex;
+    overflow: scroll ;
+    left: 460px;
+    top: -210px;
+    scroll-snap-align: x mandatory; 
+    height: 700px ;
+    border-radius: 25px;
+   
+     }
+
+.slider img{
+    width: 100%;
+    left: 0px;
+    position: sticky;
+    object-fit: cover;
+    border-radius: 5px; 
+    scroll-snap-align: center ;
+    
+    
+}
+#preguntas{
+color: rgb(131, 190, 124);
+
+position: relative;
+
+left: 1330px;
+
+top: -930px ;
+
+background-color: rgb(247, 228, 165);
+
+border-radius: 20px;
+
+max-width: 400px;
+
+padding: 50px 35px ;
+
+
+margin: 40px;
+}
+
+#rede{
+
+
+
+position: relative;
+
+left: 370px;
+
+top: -463px;
+
+}
+
+#book{
+    position:relative;
+    left: 630px;
+    top: -635px;
+}
+#escapada{
+
+
+color: rgb(131, 190, 124);
+
+position: relative;
+
+font-size : 55px;
+
+margin: 40px;
+
+left: 470px;
+
+top: -650px;
+
+}
+
+#preguntas{
+    color: rgb(131, 190, 124);
+
+position: relative;
+
+left: 1340px;
+
+top: -910px;
+
+
+
+background-color: rgb(247, 228, 165);
+
+border-radius: 20px;
+
+max-width: 400px;
+
+padding: 20px 10px ;
+  
+text-align: center;
+
+
+
+
+}
+#preguntaa{
+    color: rgb(131, 190, 124);
+
+position: relative;
+
+left: 1340px;
+
+top: -900px;
+
+margin: 40px;
+
+background-color: rgb(247, 228, 165);
+
+border-radius: 20px;
+
+max-width: 400px;
+
+padding: 90px 10px ;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+
+}
+
+#maps{
+
+
+
+position: relative;
+
+left: 1425px;
+
+top: -1090px;
+
+}
+
+#wpp{
+    position: relative;
+    top: -800px;
+    left: 500px ;
+}
+@media (max-width: 768px) {
+    * {
+        box-sizing: border-box;
+        position: relative;
+       
+        
+    }
+
+    body {
+        margin: 12px;
+        overflow-x: hidden;
+    }
+
+    h1,
+    #descripcion,
+    img,
+    #servicios,
+    p,
+    h3,
+    #servicio,
+    #reserva,
+    #mapas,
+    .slider,
+    .slider img,
+    #preguntas,
+    #preguntaa,
+    #rede,
+    #book,
+    #wpp,
+    #escapada {
+        position: static;
+        left: auto;
+        top: auto;
+        margin: 12px auto;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    #descripcion,
+    #reserva {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    #escapada {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    .slider {
+        width: 100%;
+        height: 320px;
+        aspect-ratio: auto;
+        overflow-x: auto;
+    }
+
+    .slider img {
+        width: 100%;
+        height: 100%;
+        flex-shrink: 0;
+    }
+
+    #maps {
+        position: relative;
+        left: 200px; /* Ajustá a gusto */
+        top: -120px; /* Ajustá a gusto */
+        
+        display: inline-block;
+        max-width: 100%;
+    }
+
+    #maps img,
+    #rede img,
+    #book img,
+    #wpp img {
+        width: 48px;
+        height: 48px;
+        display: inline-block;
+    }
+
+    #rede,
+    #book,
+    #wpp {
+        display: inline-block;
+        margin: 8px;
+    }
+}
